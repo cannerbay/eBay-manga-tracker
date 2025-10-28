@@ -31,7 +31,7 @@ source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 
 3. Install dependencies:
 ```bash
-pip install beautifulsoup4 requests
+pip install beautifulsoup4 requests pyinstaller
 ```
 
 ## Configuration
